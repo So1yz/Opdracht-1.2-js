@@ -39,5 +39,14 @@ document.getElementById("Opdracht9").innerHTML =
 const gesorteerdMandje = [...winkelmandje].sort();
 document.getElementById("Opdracht10").innerHTML = "Gesorteerde winkelmand: " + gesorteerdMandje.join(", ");
 
+let output = "";
+
+for (let i = 0; i < winkelmandje.length; i++) {
+    output += winkelmandje[i] + "<br>";
+}
+
+document.getElementById("Opdracht8").innerHTML = output;
+
+
 
     
